@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Refugee Learning Center</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f5f5f5; }
+        header { background: #2c3e50; color: white; padding: 20px; text-align: center; }
+        nav { background: #34495e; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        section { padding: 40px; background: white; margin: 20px; border-radius: 8px; }
+        h2 { color: #2c3e50; }
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        footer { text-align: center; padding: 20px; background: #2c3e50; color: white; margin-top: 40px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">📘 RLC • Refugee Learning Center</div>
+        <p>Empowering Refugee Children Through Education</p>
+    </header><nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#mission">Mission & Vision</a>
+    <a href="#classes">Classes</a>
+    <a href="#teacher">Teacher</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="schedule">
+    <h2>Class Schedule</h2>
+    <table style="width:100%; border-collapse: collapse;">
+        <tr style="background:#ecf0f1;">
+            <th style="padding:10px; border:1px solid #ccc;">Day</th>
+            <th style="padding:10px; border:1px solid #ccc;">Time</th>
+            <th style="padding:10px; border:1px solid #ccc;">Subject</th>
+        </tr>
+        <tr>
+            <td style="padding:10px; border:1px solid #ccc;">Monday</td>
+            <td style="padding:10px; border:1px solid #ccc;">9:00 AM – 11:00 AM</td>
+            <td style="padding:10px; border:1px solid #ccc;">English</td>
+        </tr>
+        <tr>
+            <td style="padding:10px; border:1px solid #ccc;">Tuesday</td>
+            <td style="padding:10px; border:1px solid #ccc;">9:00 AM – 11:00 AM</td>
+            <td style="padding:10px; border:1px solid #ccc;">Math</td>
+        </tr>
+        <tr>
+            <td style="padding:10px; border:1px solid #ccc;">Wednesday</td>
+            <td style="padding:10px; border:1px solid #ccc;">9:00 AM – 11:00 AM</td>
+            <td style="padding:10px; border:1px solid #ccc;">Science</td>
+        </tr>
+    </table>
+</section>
+
+
+<section id="home">
+    <h2>Welcome to Refugee Learning Center</h2>
+    <p>We provide safe, supportive, and accessible education for refugee children, helping them grow with hope and confidence.</p>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Refugee Learning Center is a community-based school focused on providing basic education to displaced and vulnerable children. Our goal is to help every child learn, dream, and build a better future.</p>
+</section>
+
+<section id="mission">
+    <h2>Mission & Vision</h2>
+    <p><strong>Mission:</strong> To deliver quality, compassionate, and accessible education to refugee children, creating a safe environment where they can learn and grow.</p>
+    <p><strong>Vision:</strong> To build a future where every refugee child has equal opportunities, strong values, and the skills needed to thrive in society.</p>
+</section>
+
+<section id="classes">
+    <h2>Our Classes</h2>
+    <ul>
+        <li>English</li>
+        <li>Math</li>
+        <li>Science</li>
+    </ul>
+</section>
+
+<section id="teacher">
+    <h2>Teacher</h2>
+    <p><strong>John Anamul</strong> — Lead Teacher</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Phone: 01175703219</p>
+</section>
+
+<footer>
+    © 2025 Refugee Learning Center
+</footer>
+
+</body>
+</html>
